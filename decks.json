@@ -1225,8 +1225,8 @@
             },
             "Geist of Saint Traft": {
                 "Data": {
-                    "ELO": 85.05040591678775,
-                    "match number": 10,
+                    "ELO": 96.84478482060445,
+                    "match number": 12,
                     "players": {
                         "Léon Le Loir": {
                             "number": 2,
@@ -1245,6 +1245,12 @@
                             "win": 2,
                             "draw": 0,
                             "lose": 5
+                        },
+                        "Maël Correia": {
+                            "number": 2,
+                            "win": 2,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "decks fought": {
@@ -1279,8 +1285,8 @@
                             "lose": 0
                         },
                         "Tovolar, Dire Overlord": {
-                            "number": 1,
-                            "win": 0,
+                            "number": 2,
+                            "win": 1,
                             "draw": 0,
                             "lose": 1
                         },
@@ -1307,6 +1313,12 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Mendicant Core, Guidelight": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
@@ -1314,18 +1326,25 @@
                         "2025-12-20": 100.39958588597945,
                         "2026-04-24": 95.80915454439699,
                         "2026-06-05": 92.34460880231273,
-                        "2026-06-06": 85.05040591678775
+                        "2026-06-06": 85.05040591678775,
+                        "2026-09-11": 96.84478482060445
                     }
                 },
                 "Data Tournoi": {
-                    "ELO": 95.86165953017532,
-                    "match number": 3,
+                    "ELO": 107.28373990336544,
+                    "match number": 5,
                     "players": {
                         "Æddis Desaw": {
                             "number": 3,
                             "win": 1,
                             "draw": 0,
                             "lose": 2
+                        },
+                        "Maël Correia": {
+                            "number": 2,
+                            "win": 2,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "decks fought": {
@@ -1346,10 +1365,23 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Tovolar, Dire Overlord": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Mendicant Core, Guidelight": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
-                        "2026-06-06": 95.86165953017532
+                        "2026-06-06": 95.86165953017532,
+                        "2026-09-11": 107.28373990336544
                     }
                 }
             }
@@ -1697,12 +1729,18 @@
         "Decks": {
             "Anax and Cymede": {
                 "Data": {
-                    "ELO": 114.85182453798183,
-                    "match number": 6,
+                    "ELO": 115.12646982657284,
+                    "match number": 8,
                     "players": {
                         "Nicolas Gaidier": {
                             "number": 6,
                             "win": 5,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "David Tanguy": {
+                            "number": 2,
+                            "win": 1,
                             "draw": 0,
                             "lose": 1
                         }
@@ -1715,8 +1753,8 @@
                             "lose": 0
                         },
                         "Wylie Duke, Atiin Hero": {
-                            "number": 1,
-                            "win": 1,
+                            "number": 2,
+                            "win": 2,
                             "draw": 0,
                             "lose": 0
                         },
@@ -1743,20 +1781,49 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Tovolar, Dire Overlord": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
                         "2025-05-11": 112.92793746101121,
                         "2025-11-29": 116.86935610185105,
-                        "2025-12-07": 114.85182453798183
+                        "2025-12-07": 114.85182453798183,
+                        "2026-09-11": 115.12646982657284
                     }
                 },
                 "Data Tournoi": {
-                    "ELO": 100,
-                    "match number": 0,
-                    "players": {},
-                    "decks fought": {},
-                    "historic": {}
+                    "ELO": 100.65294070467169,
+                    "match number": 2,
+                    "players": {
+                        "David Tanguy": {
+                            "number": 2,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 1
+                        }
+                    },
+                    "decks fought": {
+                        "Tovolar, Dire Overlord": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Wylie Duke, Atiin Hero": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        }
+                    },
+                    "historic": {
+                        "2026-09-11": 100.65294070467169
+                    }
                 }
             }
         },
@@ -1766,14 +1833,14 @@
         "Decks": {
             "Zurgo Helmsmasher": {
                 "Data": {
-                    "ELO": 96.14454122735879,
-                    "match number": 7,
+                    "ELO": 91.85461831976932,
+                    "match number": 8,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 6,
+                            "number": 7,
                             "win": 3,
                             "draw": 0,
-                            "lose": 3
+                            "lose": 4
                         },
                         "Jean Jouve": {
                             "number": 1,
@@ -1824,12 +1891,19 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Grub, Storied Matriarch": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
                         "2025-12-05": 95.94937340106024,
                         "2025-12-12": 100.47928344550071,
-                        "2026-02-22": 96.14454122735879
+                        "2026-02-22": 96.14454122735879,
+                        "2026-09-19": 91.85461831976932
                     }
                 },
                 "Data Tournoi": {
@@ -2347,14 +2421,14 @@
         "Decks": {
             "Dovin Baan": {
                 "Data": {
-                    "ELO": 104.6937387742565,
-                    "match number": 17,
+                    "ELO": 98.97667055798401,
+                    "match number": 18,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 17,
+                            "number": 18,
                             "win": 7,
                             "draw": 6,
-                            "lose": 4
+                            "lose": 5
                         }
                     },
                     "decks fought": {
@@ -2441,6 +2515,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Azor, the Lawbringer": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -2452,7 +2532,8 @@
                         "2026-01-30": 110.15217573371882,
                         "2026-03-22": 114.02079239052476,
                         "2026-03-28": 108.54212783383237,
-                        "2026-06-06": 104.6937387742565
+                        "2026-06-06": 104.6937387742565,
+                        "2026-09-19": 98.97667055798401
                     }
                 },
                 "Data Tournoi": {
@@ -2872,14 +2953,14 @@
         "Decks": {
             "Admiral Beckett Brass": {
                 "Data": {
-                    "ELO": 71.17117174745454,
-                    "match number": 11,
+                    "ELO": 65.74455104447617,
+                    "match number": 12,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 11,
+                            "number": 12,
                             "win": 3,
                             "draw": 0,
-                            "lose": 8
+                            "lose": 9
                         }
                     },
                     "decks fought": {
@@ -2948,6 +3029,12 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Ral, Izzet Viceroy": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -2957,7 +3044,8 @@
                         "2025-03-30": 88.32855529521704,
                         "2025-05-11": 82.74792117285314,
                         "2025-08-17": 76.9257913125789,
-                        "2026-02-07": 71.17117174745454
+                        "2026-02-07": 71.17117174745454,
+                        "2026-09-19": 65.74455104447617
                     }
                 },
                 "Data Tournoi": {
@@ -3211,12 +3299,12 @@
             },
             "Azor, the Lawbringer": {
                 "Data": {
-                    "ELO": 110.54325076746974,
-                    "match number": 2,
+                    "ELO": 116.26031898374224,
+                    "match number": 3,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 2,
-                            "win": 2,
+                            "number": 3,
+                            "win": 3,
                             "draw": 0,
                             "lose": 0
                         }
@@ -3233,11 +3321,18 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Dovin Baan": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
                         "2025-06-05": 105.4233067706744,
-                        "2025-09-12": 110.54325076746974
+                        "2025-09-12": 110.54325076746974,
+                        "2026-09-19": 116.26031898374224
                     }
                 },
                 "Data Tournoi": {
@@ -3505,14 +3600,14 @@
             },
             "Etrata, the Silencer": {
                 "Data": {
-                    "ELO": 96.52220786692939,
-                    "match number": 7,
+                    "ELO": 90.19378736475828,
+                    "match number": 8,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 7,
+                            "number": 8,
                             "win": 3,
                             "draw": 1,
-                            "lose": 3
+                            "lose": 4
                         }
                     },
                     "decks fought": {
@@ -3551,6 +3646,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Wrenn and Seven": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -3558,7 +3659,8 @@
                         "2025-03-30": 104.14439650354595,
                         "2025-05-11": 98.15076896742251,
                         "2025-06-14": 92.31589053122431,
-                        "2026-02-07": 96.52220786692939
+                        "2026-02-07": 96.52220786692939,
+                        "2026-09-06": 90.19378736475828
                     }
                 },
                 "Data Tournoi": {
@@ -3659,12 +3761,12 @@
             },
             "Ral, Izzet Viceroy": {
                 "Data": {
-                    "ELO": 105.5745381585885,
-                    "match number": 3,
+                    "ELO": 116.59261202189747,
+                    "match number": 5,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 3,
-                            "win": 2,
+                            "number": 5,
+                            "win": 4,
                             "draw": 0,
                             "lose": 1
                         }
@@ -3687,11 +3789,24 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Dina, Soul Steeper": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Admiral Beckett Brass": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
                         "2025-12-05": 105.65273560346299,
-                        "2025-12-17": 105.5745381585885
+                        "2025-12-17": 105.5745381585885,
+                        "2026-09-19": 116.59261202189747
                     }
                 },
                 "Data Tournoi": {
@@ -4443,12 +4558,12 @@
             },
             "Oko, Thief of Crowns": {
                 "Data": {
-                    "ELO": 113.24854194069536,
-                    "match number": 6,
+                    "ELO": 119.1288047689506,
+                    "match number": 7,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 4,
-                            "win": 2,
+                            "number": 5,
+                            "win": 3,
                             "draw": 0,
                             "lose": 2
                         },
@@ -4489,13 +4604,20 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Sanar, Unfinished Genius": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
                         "2024-10-18": 95.26736483005334,
                         "2025-06-09": 106.9419762762283,
                         "2025-11-09": 108.48381741260383,
-                        "2025-12-17": 113.24854194069536
+                        "2025-12-17": 113.24854194069536,
+                        "2026-09-19": 119.1288047689506
                     }
                 },
                 "Data Tournoi": {
@@ -5859,14 +5981,14 @@
         "Decks": {
             "Dina, Soul Steeper": {
                 "Data": {
-                    "ELO": 72.5297907873969,
-                    "match number": 7,
+                    "ELO": 66.9383376270663,
+                    "match number": 8,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 7,
+                            "number": 8,
                             "win": 1,
                             "draw": 0,
-                            "lose": 6
+                            "lose": 7
                         }
                     },
                     "decks fought": {
@@ -5911,6 +6033,12 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Ral, Izzet Viceroy": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -5919,7 +6047,8 @@
                         "2024-12-31": 79.34393942668194,
                         "2025-03-30": 84.20184734380582,
                         "2025-05-11": 78.53493806261159,
-                        "2026-02-16": 72.5297907873969
+                        "2026-02-16": 72.5297907873969,
+                        "2026-09-19": 66.9383376270663
                     }
                 },
                 "Data Tournoi": {
@@ -6365,12 +6494,12 @@
             },
             "Wrenn and Seven": {
                 "Data": {
-                    "ELO": 96.8161147253453,
-                    "match number": 17,
+                    "ELO": 103.14453522751641,
+                    "match number": 18,
                     "players": {
                         "Charlotte Beauchamp": {
-                            "number": 17,
-                            "win": 7,
+                            "number": 18,
+                            "win": 8,
                             "draw": 1,
                             "lose": 9
                         }
@@ -6465,6 +6594,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Etrata, the Silencer": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
@@ -6476,7 +6611,8 @@
                         "2025-05-11": 93.28675412329729,
                         "2025-07-24": 89.03264404305577,
                         "2025-09-07": 84.68203905187936,
-                        "2026-09-05": 96.8161147253453
+                        "2026-09-05": 96.8161147253453,
+                        "2026-09-06": 103.14453522751641
                     }
                 },
                 "Data Tournoi": {
@@ -6615,8 +6751,8 @@
             },
             "Tovolar, Dire Overlord": {
                 "Data": {
-                    "ELO": 84.71463919710334,
-                    "match number": 22,
+                    "ELO": 86.0060071135277,
+                    "match number": 25,
                     "players": {
                         "Charlotte Beauchamp": {
                             "number": 15,
@@ -6631,10 +6767,10 @@
                             "lose": 2
                         },
                         "Nicolas Gaidier": {
-                            "number": 1,
-                            "win": 0,
+                            "number": 4,
+                            "win": 2,
                             "draw": 0,
-                            "lose": 1
+                            "lose": 2
                         },
                         "Thomas Besnard": {
                             "number": 3,
@@ -6765,6 +6901,18 @@
                             "lose": 1
                         },
                         "Geist of Saint Traft": {
+                            "number": 2,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Anax and Cymede": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Wylie Duke, Atiin Hero": {
                             "number": 1,
                             "win": 1,
                             "draw": 0,
@@ -6784,12 +6932,13 @@
                         "2025-06-01": 97.86678849632608,
                         "2025-06-13": 94.03165943925927,
                         "2025-12-05": 79.9689505197834,
-                        "2026-06-05": 84.71463919710334
+                        "2026-06-05": 84.71463919710334,
+                        "2026-09-11": 86.0060071135277
                     }
                 },
                 "Data Tournoi": {
-                    "ELO": 85.57782794014878,
-                    "match number": 11,
+                    "ELO": 87.15841661104609,
+                    "match number": 14,
                     "players": {
                         "Charlotte Beauchamp": {
                             "number": 6,
@@ -6808,6 +6957,12 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 3
+                        },
+                        "Nicolas Gaidier": {
+                            "number": 3,
+                            "win": 2,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "decks fought": {
@@ -6876,13 +7031,32 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Anax and Cymede": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Geist of Saint Traft": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Wylie Duke, Atiin Hero": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
                         "2024-08-03": 114.91933500728632,
                         "2024-10-12": 104.69477391522851,
                         "2025-06-13": 99.98533398432717,
-                        "2025-12-05": 85.57782794014878
+                        "2025-12-05": 85.57782794014878,
+                        "2026-09-11": 87.15841661104609
                     }
                 }
             },
@@ -10363,14 +10537,14 @@
             },
             "Niv-Mizzet, Supreme": {
                 "Data": {
-                    "ELO": 94.09935090944892,
-                    "match number": 3,
+                    "ELO": 89.97783767199523,
+                    "match number": 4,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 3,
+                            "number": 4,
                             "win": 1,
                             "draw": 0,
-                            "lose": 2
+                            "lose": 3
                         }
                     },
                     "decks fought": {
@@ -10391,11 +10565,18 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Huatli, Poet of Unity": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
                         "2026-03-29": 105.4944767679874,
-                        "2026-05-23": 94.09935090944892
+                        "2026-05-23": 94.09935090944892,
+                        "2026-09-19": 89.97783767199523
                     }
                 },
                 "Data Tournoi": {
@@ -12465,8 +12646,8 @@
             },
             "Huatli, Poet of Unity": {
                 "Data": {
-                    "ELO": 119.11323145005849,
-                    "match number": 10,
+                    "ELO": 123.23474468751218,
+                    "match number": 11,
                     "players": {
                         "Florentin Royer": {
                             "number": 1,
@@ -12475,8 +12656,8 @@
                             "lose": 1
                         },
                         "Nicolas Gaidier": {
-                            "number": 5,
-                            "win": 4,
+                            "number": 6,
+                            "win": 5,
                             "draw": 0,
                             "lose": 1
                         },
@@ -12547,6 +12728,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Niv-Mizzet, Supreme": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
@@ -12555,7 +12742,8 @@
                         "2025-05-16": 105.1956391265667,
                         "2025-09-07": 109.54624411774311,
                         "2025-11-29": 113.44983381483632,
-                        "2026-03-07": 119.11323145005849
+                        "2026-03-07": 119.11323145005849,
+                        "2026-09-19": 123.23474468751218
                     }
                 },
                 "Data Tournoi": {
@@ -13484,8 +13672,8 @@
             },
             "Wylie Duke, Atiin Hero": {
                 "Data": {
-                    "ELO": 55.811741225706534,
-                    "match number": 45,
+                    "ELO": 53.85577456071318,
+                    "match number": 48,
                     "players": {
                         "Louis Liard": {
                             "number": 20,
@@ -13494,10 +13682,10 @@
                             "lose": 9
                         },
                         "Charlotte Beauchamp": {
-                            "number": 25,
-                            "win": 7,
+                            "number": 28,
+                            "win": 8,
                             "draw": 1,
-                            "lose": 17
+                            "lose": 19
                         }
                     },
                     "decks fought": {
@@ -13592,10 +13780,10 @@
                             "lose": 1
                         },
                         "Anax and Cymede": {
-                            "number": 1,
+                            "number": 2,
                             "win": 0,
                             "draw": 0,
-                            "lose": 1
+                            "lose": 2
                         },
                         "Vohar, Vodalian Desecrator": {
                             "number": 1,
@@ -13716,6 +13904,18 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Mendicant Core, Guidelight": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Tovolar, Dire Overlord": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -13736,12 +13936,13 @@
                         "2025-10-10": 69.84677067489227,
                         "2025-12-12": 66.6571164722265,
                         "2026-01-23": 59.07878150025462,
-                        "2026-03-21": 55.811741225706534
+                        "2026-03-21": 55.811741225706534,
+                        "2026-09-11": 53.85577456071318
                     }
                 },
                 "Data Tournoi": {
-                    "ELO": 69.46893153592212,
-                    "match number": 26,
+                    "ELO": 66.79847902801639,
+                    "match number": 29,
                     "players": {
                         "Louis Liard": {
                             "number": 20,
@@ -13750,10 +13951,10 @@
                             "lose": 9
                         },
                         "Charlotte Beauchamp": {
-                            "number": 6,
-                            "win": 1,
+                            "number": 9,
+                            "win": 2,
                             "draw": 0,
-                            "lose": 5
+                            "lose": 7
                         }
                     },
                     "decks fought": {
@@ -13882,6 +14083,24 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Mendicant Core, Guidelight": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
+                        },
+                        "Anax and Cymede": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Tovolar, Dire Overlord": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -13892,7 +14111,8 @@
                         "2025-10-10": 85.97389176944253,
                         "2025-12-12": 81.89137443296843,
                         "2026-01-23": 73.29211089507234,
-                        "2026-03-21": 69.46893153592212
+                        "2026-03-21": 69.46893153592212,
+                        "2026-09-11": 66.79847902801639
                     }
                 }
             },
@@ -18734,14 +18954,14 @@
             },
             "Mendicant Core, Guidelight": {
                 "Data": {
-                    "ELO": 103.39426609137519,
-                    "match number": 9,
+                    "ELO": 91.98984064753645,
+                    "match number": 11,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 6,
+                            "number": 8,
                             "win": 3,
                             "draw": 0,
-                            "lose": 3
+                            "lose": 5
                         },
                         "Jean Jouve": {
                             "number": 3,
@@ -18798,6 +19018,18 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Wylie Duke, Atiin Hero": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Geist of Saint Traft": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -18805,18 +19037,19 @@
                         "2025-05-10": 100.49654130131128,
                         "2025-06-09": 96.32723001227437,
                         "2025-06-13": 98.29166632545713,
-                        "2026-01-08": 103.39426609137519
+                        "2026-01-08": 103.39426609137519,
+                        "2026-09-11": 91.98984064753645
                     }
                 },
                 "Data Tournoi": {
-                    "ELO": 104.9670380626316,
-                    "match number": 6,
+                    "ELO": 93.9818808217782,
+                    "match number": 8,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 3,
+                            "number": 5,
                             "win": 2,
                             "draw": 0,
-                            "lose": 1
+                            "lose": 3
                         },
                         "Jean Jouve": {
                             "number": 3,
@@ -18861,11 +19094,24 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Wylie Duke, Atiin Hero": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
+                        },
+                        "Geist of Saint Traft": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
                         "2025-04-26": 104.63323701983408,
-                        "2025-06-13": 104.9670380626316
+                        "2025-06-13": 104.9670380626316,
+                        "2026-09-11": 93.9818808217782
                     }
                 }
             },
@@ -19058,12 +19304,12 @@
             },
             "Chandra, Spark Hunter": {
                 "Data": {
-                    "ELO": 80.40879927367199,
-                    "match number": 6,
+                    "ELO": 86.26505376455755,
+                    "match number": 7,
                     "players": {
                         "Dylan Bellier": {
-                            "number": 5,
-                            "win": 1,
+                            "number": 6,
+                            "win": 2,
                             "draw": 0,
                             "lose": 4
                         },
@@ -19110,6 +19356,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Haliya, Ascendant Cadet": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
@@ -19118,7 +19370,8 @@
                         "2025-07-31": 85.7321163135897,
                         "2025-09-12": 80.3241591941823,
                         "2025-11-28": 75.24845356490171,
-                        "2026-01-30": 80.40879927367199
+                        "2026-01-30": 80.40879927367199,
+                        "2026-09-19": 86.26505376455755
                     }
                 },
                 "Data Tournoi": {
@@ -20588,14 +20841,14 @@
         "Decks": {
             "Haliya, Ascendant Cadet": {
                 "Data": {
-                    "ELO": 93.10796964512262,
-                    "match number": 3,
+                    "ELO": 87.25171515423706,
+                    "match number": 4,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 3,
+                            "number": 4,
                             "win": 1,
                             "draw": 0,
-                            "lose": 2
+                            "lose": 3
                         }
                     },
                     "decks fought": {
@@ -20616,11 +20869,18 @@
                             "win": 0,
                             "draw": 0,
                             "lose": 1
+                        },
+                        "Chandra, Spark Hunter": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
                         "2025-08-09": 98.4677058082048,
-                        "2025-11-28": 93.10796964512262
+                        "2025-11-28": 93.10796964512262,
+                        "2026-09-19": 87.25171515423706
                     }
                 },
                 "Data Tournoi": {
@@ -22076,12 +22336,12 @@
             },
             "Grub, Storied Matriarch": {
                 "Data": {
-                    "ELO": 96.94076392752237,
-                    "match number": 9,
+                    "ELO": 101.23068683511184,
+                    "match number": 10,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 9,
-                            "win": 5,
+                            "number": 10,
+                            "win": 6,
                             "draw": 0,
                             "lose": 4
                         }
@@ -22122,6 +22382,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Zurgo Helmsmasher": {
+                            "number": 1,
+                            "win": 1,
+                            "draw": 0,
+                            "lose": 0
                         }
                     },
                     "historic": {
@@ -22129,7 +22395,8 @@
                         "2026-01-23": 94.26843207146706,
                         "2026-03-07": 98.20614872266789,
                         "2026-03-09": 92.4192258857626,
-                        "2026-03-29": 96.94076392752237
+                        "2026-03-29": 96.94076392752237,
+                        "2026-09-19": 101.23068683511184
                     }
                 },
                 "Data Tournoi": {
@@ -22946,14 +23213,14 @@
         "Decks": {
             "Sanar, Unfinished Genius": {
                 "Data": {
-                    "ELO": 133.8254388457337,
-                    "match number": 9,
+                    "ELO": 127.94517601747845,
+                    "match number": 10,
                     "players": {
                         "Nicolas Gaidier": {
-                            "number": 9,
+                            "number": 10,
                             "win": 9,
                             "draw": 0,
-                            "lose": 0
+                            "lose": 1
                         }
                     },
                     "decks fought": {
@@ -22992,6 +23259,12 @@
                             "win": 1,
                             "draw": 0,
                             "lose": 0
+                        },
+                        "Oko, Thief of Crowns": {
+                            "number": 1,
+                            "win": 0,
+                            "draw": 0,
+                            "lose": 1
                         }
                     },
                     "historic": {
@@ -22999,7 +23272,8 @@
                         "2026-04-14": 107.87825044264456,
                         "2026-04-22": 111.51916358466491,
                         "2026-04-24": 123.30955359479054,
-                        "2026-05-23": 133.8254388457337
+                        "2026-05-23": 133.8254388457337,
+                        "2026-09-19": 127.94517601747845
                     }
                 },
                 "Data Tournoi": {

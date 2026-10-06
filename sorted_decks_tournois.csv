@@ -1,6 +1,6 @@
 Decks,Set,ELO
 "Lagrella, the Magpie",snc,62.81758715292375
-"Wylie Duke, Atiin Hero",otj,69.46893153592212
+"Wylie Duke, Atiin Hero",otj,66.79847902801639
 Marina Vendrell,dsk,72.04907379275694
 "Trystan, Callous Cultivator",ecl,72.74215749065016
 Vorinclex,khm,75.56232592882718
@@ -14,10 +14,10 @@ Vorinclex,khm,75.56232592882718
 "Neriv, Heart of the Storm",tdm,85.05096947919641
 Rafiq of the Many,ala,85.05824011726938
 "Choco, Seeker of Paradise",fin,85.14096600851023
-"Tovolar, Dire Overlord",mid,85.57782794014878
 "Marchesa, Dealer of Death",otj,86.30851226372387
 "Illuna, Apex of Wishes",iko,86.69447053787475
 "Wydwen, the Biting Gale",lrw,87.08872072305074
+"Tovolar, Dire Overlord",mid,87.15841661104609
 Professor Dellian Fel,sos,88.51541103133411
 "Niv-Mizzet, Supreme",mat,89.0467768233048
 "Harbin, Vanguard Aviator",bro,89.84721379107678
@@ -36,6 +36,7 @@ Professor Dellian Fel,sos,88.51541103133411
 "Totentanz, Swarm Piper",woe,91.80196282918584
 "Abigale, Poet Laureate",sos,91.84188577410171
 Glissa Sunslayer,one,93.21617092285334
+"Mendicant Core, Guidelight",dft,93.9818808217782
 High Perfect Morcant,ecl,94.49437703207062
 "Johann, Apprentice Sorcerer",woe,94.60908143385947
 "Jodah, the Unifier",dmu,94.6522310125152
@@ -59,7 +60,6 @@ Kaito Shizuki,neo,95.1572944116722
 Quintorius Kand,lci,95.33707748947505
 "Prismari, the Inspiration",sos,95.39120936365602
 "Lukka, Bound to Ruin",one,95.69862095638541
-Geist of Saint Traft,isd,95.86165953017532
 "Far Fortune, End Boss",dft,95.8669869829201
 "Oko, Lorwyn Liege",ecl,95.89752428701647
 "Aang, Swift Savior",tla,96.00927431949685
@@ -93,7 +93,6 @@ Liliana of the Veil,isd,100
 "Thalia, Guardian of Thraben",dka,100
 "Isperia, Supreme Judge",rtr,100
 Domri Rade,gtc,100
-Anax and Cymede,ths,100
 "Ulamog, the Ceaseless Hunger",bfz,100
 "Olivia, Mobilized for War",soi,100
 "Chandra, Torch of Defiance",kld,100
@@ -163,6 +162,7 @@ Gran-Gran,tla,100
 "Miriam, Herd Whisperer",otj,100.19406767351737
 "Mabel, Heir to Cragflame",blb,100.36986193996937
 "Angrath, the Flame-Chained",rix,100.61898418233393
+Anax and Cymede,ths,100.65294070467169
 "Gev, Scaled Scorch",blb,100.65307071116011
 The Mycotyrant,lci,100.78289713400758
 Zurgo Helmsmasher,ktk,101.05909630288507
@@ -181,7 +181,6 @@ Thraximundar,arb,104.84904952711389
 "Ziatora, the Incinerator",snc,104.87062858907986
 "Nicol Bolas, God-Pharaoh",hou,104.8836671169272
 "Malcolm, Alluring Scoundrel",lci,104.92923384507357
-"Mendicant Core, Guidelight",dft,104.9670380626316
 "Mimeoplasm, Revered One",dft,105.00865992148218
 "Rem Karolus, Stalwart Slayer",mid,105.03723524795461
 "Kaito, Bane of Nightmares",dsk,105.0854225066805
@@ -195,6 +194,7 @@ Thraximundar,arb,104.84904952711389
 "Depala, Pilot Exemplar",kld,105.7293875579672
 "Zurgo, Thunder's Decree",tdm,105.85523681399957
 "Nicol Bolas, Dragon-God",war,106.92992796091859
+Geist of Saint Traft,isd,107.28373990336544
 Dark Leo & Shredder,tmt,107.4447938388069
 "Kirol, History Buff",sos,107.9128983636564
 Eshki Dragonclaw,tdm,108.97529088775659

@@ -1,10 +1,10 @@
 Decks,Set,ELO
 "Isperia, Supreme Judge",rtr,49.319533963914125
-"Wylie Duke, Atiin Hero",otj,55.811741225706534
+"Wylie Duke, Atiin Hero",otj,53.85577456071318
 "Zoraline, Cosmos Caller",blb,59.09968153563478
 "Yenna, Redtooth Regent",woe,61.67927301628842
-Admiral Beckett Brass,xln,71.17117174745454
-"Dina, Soul Steeper",stx,72.5297907873969
+Admiral Beckett Brass,xln,65.74455104447617
+"Dina, Soul Steeper",stx,66.9383376270663
 "Totentanz, Swarm Piper",woe,72.54001110422584
 Marina Vendrell,dsk,73.62641340107879
 "Lagrella, the Magpie",snc,74.17173225016342
@@ -13,26 +13,26 @@ Vorinclex,khm,75.56232592882718
 "Nahiri, the Harbinger",soi,75.93589671110472
 "Trystan, Callous Cultivator",ecl,77.51868980075635
 "Satsuki, the Living Lore",neo,78.87721669442537
-"Chandra, Spark Hunter",dft,80.40879927367199
 "Alpharael, Dreaming Acolyte",eoe,80.82251093405424
 Gideon Jura,roe,81.1154046807202
 "Voja, Jaws of the Conclave",mkm,82.71789009274359
 "Wydwen, the Biting Gale",lrw,82.84756733867873
 "Alela, Artful Provocateur",eld,83.49062189571424
 "Sygg, Wanderwine Wisdom",ecl,83.9172671456518
-"Tovolar, Dire Overlord",mid,84.71463919710334
 "Abuelo, Ancestral Echo",lci,84.72158218152117
 "Greta, Sweettooth Scourge",woe,84.79853936961054
 "Firja, Judge of Valor",khm,84.89044335805622
 "Tatsunari, Toad Rider",neo,84.97153186992284
 "Hapatra, Vizier of Poisons",akh,84.99824520578613
-Geist of Saint Traft,isd,85.05040591678775
 Rafiq of the Many,ala,85.05824011726938
 Domri Rade,gtc,85.41229298841576
 "Chandra, Bold Pyromancer",dom,85.53036320221335
 "Dovin, Grand Arbiter",rna,85.69830634616821
+"Tovolar, Dire Overlord",mid,86.0060071135277
 "Vraska, Relic Seeker",xln,86.0126702280872
 "Abigale, Poet Laureate",sos,86.02382080568059
+"Chandra, Spark Hunter",dft,86.26505376455755
+"Haliya, Ascendant Cadet",eoe,87.25171515423706
 "Illuna, Apex of Wishes",iko,87.30247195484068
 "Brigid, Clachan's Heart",ecl,87.37550057757325
 "Mishra, Claimed by Gix",bro,87.39980888616529
@@ -44,10 +44,12 @@ Professor Dellian Fel,sos,89.35435298246381
 "Snapdax, Apex of the Hunt",iko,89.5556665829981
 "Falco Spara, Pactweaver",snc,89.73896426765863
 "Byrke, Long Ear of the Law",blb,89.91236505689812
+"Niv-Mizzet, Supreme",mat,89.97783767199523
 "Sméagol, Helpful Guide",ltr,90.08502061283328
 "Vivien, Monsters' Advocate",iko,90.08598372202424
 "Raff Capashen, Ship's Mage",dom,90.09353160738355
 Niv-Mizzet Reborn,war,90.0945607798693
+"Etrata, the Silencer",grn,90.19378736475828
 "Baylen, the Haymaker",blb,90.20091553143418
 "Kalain, Reclusive Painter",afr,90.44054118253675
 "Titania, Voice of Gaea",bro,90.48744166398204
@@ -57,13 +59,13 @@ Chandra Nalaar,lrw,90.94832345238774
 "Katilda, Dawnhart Prime",mid,91.04754684235623
 "Choco, Seeker of Paradise",fin,91.276510340893
 "Blech, Loafing Pest",sos,91.34854787140638
+Zurgo Helmsmasher,ktk,91.85461831976932
 "Toph, Hardheaded Teacher",tla,91.9680947718159
+"Mendicant Core, Guidelight",dft,91.98984064753645
 "Camellia, the Seedmiser",blb,92.18434459962434
 Glissa Sunslayer,one,92.48336664176367
-"Haliya, Ascendant Cadet",eoe,93.10796964512262
 The Mindskinner,dsk,93.32040237657786
 "Helga, Skittish Seer",blb,93.47079446881456
-"Niv-Mizzet, Supreme",mat,94.09935090944892
 "Esika, God of the Tree // The Prismatic Bridge",khm,94.11616346396738
 Beluna Grandsquall,woe,94.28937362737126
 "Koma, Cosmos Serpent",khm,94.39338008571107
@@ -93,19 +95,17 @@ Quintorius Kand,lci,95.33747354102896
 "Alania, Divergent Storm",blb,95.59499355227278
 Gladiolus Amicitia,fin,95.61722764218177
 "Angrath, the Flame-Chained",rix,95.67565712467967
-Zurgo Helmsmasher,ktk,96.14454122735879
-"Etrata, the Silencer",grn,96.52220786692939
 "Kyodai, Soul of Kamigawa",neo,96.63158518635271
 The Mycotyrant,lci,96.65358819085685
 "Aang, Swift Savior",tla,96.79186035963991
-Wrenn and Seven,mid,96.8161147253453
-"Grub, Storied Matriarch",ecl,96.94076392752237
+Geist of Saint Traft,isd,96.84478482060445
 "Silk, Web Weaver",spm,97.0503794080416
 "Maralen, Fae Ascendant",ecl,97.51861761259016
 "Vohar, Vodalian Desecrator",dmu,98.70703386359848
 "Betor, Kin to All",tdm,98.78319978464062
 "Neriv, Heart of the Storm",tdm,98.79622662638668
 "Ozai, the Phoenix King",tla,98.88302189663088
+Dovin Baan,kld,98.97667055798401
 Sharae of Numbing Depths,woe,99.23445860935202
 "Marchesa, Dealer of Death",otj,99.25132642996844
 "Oko, the Ringleader",otj,99.36366441747462
@@ -129,13 +129,14 @@ Eriette of the Charmed Apple,woe,100.40464242277913
 "Brokkos, Apex of Forever",iko,100.50475053565715
 Sarkhan Unbroken,dtk,100.69016673898065
 "Rocco, Street Chef",mat,101.09071733344888
+"Grub, Storied Matriarch",ecl,101.23068683511184
 "Gev, Scaled Scorch",blb,101.27331659537994
 "Dyadrine, Synthesis Amalgam",eoe,101.54830222941928
 "Silverquill, the Disputant",sos,101.58476870515874
 Zurgo and Ojutai,mom,102.37866545676073
 "Vial Smasher, Gleeful Grenadier",otj,102.52130754672967
+Wrenn and Seven,mid,103.14453522751641
 "Anim Pakal, Thousandth Moon",lci,103.30186407745211
-"Mendicant Core, Guidelight",dft,103.39426609137519
 "Ziatora, the Incinerator",snc,103.43759030365013
 "Kirol, Attentive First-Year",ecl,103.91516762402007
 "Ash, Party Crasher",ecl,104.0389859693797
@@ -151,7 +152,6 @@ Mabouba,tla,104.09418857698327
 Thraximundar,arb,104.43491887436967
 "Zuko, Conflicted",tla,104.54119746532209
 Gran-Gran,tla,104.60024202663004
-Dovin Baan,kld,104.6937387742565
 "Ob Nixilis, the Adversary",snc,104.70931123861872
 The Wandering Rescuer,dsk,104.71888978876225
 Satoru Umezawa,neo,104.73366678067035
@@ -167,7 +167,6 @@ Satoru Umezawa,neo,104.73366678067035
 "Nissa, Who Shakes the World",war,105.37404373102271
 "Rielle, the Everwise",iko,105.46399408403983
 "Rem Karolus, Stalwart Slayer",mid,105.49355317404996
-"Ral, Izzet Viceroy",grn,105.5745381585885
 "Ureni, the Song Unending",tdm,105.59428066331158
 "Loot, the Pathfinder",dft,105.5977817444552
 "Depala, Pilot Exemplar",kld,105.86229530864004
@@ -188,28 +187,28 @@ Hylda of the Icy Crown,woe,108.69752358478344
 "Lightning, Army of One",fin,109.81912150858916
 "Korvold, Fae-Cursed King",eld,110.2953061871951
 "Lord Skitter, Sewer King",woe,110.2958755706627
-"Azor, the Lawbringer",rix,110.54325076746974
 "Kefka, Court Mage",fin,111.46522311333554
 "Far Fortune, End Boss",dft,111.71837826851154
 "Tajic, Legion's Edge",grn,112.79139491381437
-"Oko, Thief of Crowns",eld,113.24854194069536
 "Chandra, Dressed to Kill",vow,113.57054401724974
 "Narset, Jeskai Waymaster",tdm,113.67038776326392
 "Kolodin, Triumph Caster",dft,114.39776671917272
 "Chandra, Torch of Defiance",kld,114.65237736454152
 "Kaito, Bane of Nightmares",dsk,114.80015870507357
-Anax and Cymede,ths,114.85182453798183
 "Adeline, Resplendent Cathar",mid,114.87723561288576
 "Skithiryx, the Blight Dragon",som,115.12447377262689
+Anax and Cymede,ths,115.12646982657284
 "Glarb, Calamity's Augur",blb,115.12659374705234
 "Jenova, Ancient Calamity",fin,115.4588051578703
 Eshki Dragonclaw,tdm,115.5539960595791
 The Wandering Emperor,neo,115.6156552758449
 Thalia and The Gitrog Monster,mom,115.79393198928007
+"Azor, the Lawbringer",rix,116.26031898374224
+"Ral, Izzet Viceroy",grn,116.59261202189747
 "Aurelia, Exemplar of Justice",grn,117.64042166987277
 Dark Leo & Shredder,tmt,117.76599814391913
 "Olivia, Crimson Bride",vow,118.07164133572
-"Huatli, Poet of Unity",lci,119.11323145005849
+"Oko, Thief of Crowns",eld,119.1288047689506
 "Raffine, Scheming Seer",snc,119.36427346069266
 "Atraxa, Grand Unifier",one,119.52932902831881
 "Nashi, Searcher in the Dark",dsk,119.59840055905339
@@ -217,14 +216,15 @@ Dark Leo & Shredder,tmt,117.76599814391913
 "Zurgo, Thunder's Decree",tdm,120.99559048411874
 "Mabel, Heir to Cragflame",blb,121.2748571063917
 "Syr Vondam, Sunstar Exemplar",eoe,122.91921113947832
+"Huatli, Poet of Unity",lci,123.23474468751218
 "Teferi, Time Raveler",war,124.12430220951983
 "Lagorin, Soul of Alacria",dft,126.38977121205477
+"Sanar, Unfinished Genius",sos,127.94517601747845
 The Swarmweaver,dsk,129.01704728482514
 "Nicol Bolas, Dragon-God",war,130.2295041461517
 "Sigarda, Champion of Light",mid,130.63076928260818
 "Winter, Misanthropic Guide",dsk,132.117019200009
 "Ash, Party Crasher",woe,133.60535492022115
-"Sanar, Unfinished Genius",sos,133.8254388457337
 "Niko, Light of Hope",dsk,141.6440378812252
 "Arabella, Abandoned Doll",dsk,171.71127948527783
 "Finneas, Ace Archer",blb,173.71341617782392

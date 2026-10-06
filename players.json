@@ -895,7 +895,7 @@
     },
     "Charlotte Beauchamp": {
         "Data": {
-            "match number": 309,
+            "match number": 313,
             "decks played": {
                 "Totentanz, Swarm Piper": {
                     "number": 38,
@@ -904,8 +904,8 @@
                     "lose": 21
                 },
                 "Wrenn and Seven": {
-                    "number": 17,
-                    "win": 7,
+                    "number": 18,
+                    "win": 8,
                     "draw": 1,
                     "lose": 9
                 },
@@ -946,10 +946,10 @@
                     "lose": 12
                 },
                 "Wylie Duke, Atiin Hero": {
-                    "number": 25,
-                    "win": 7,
+                    "number": 28,
+                    "win": 8,
                     "draw": 1,
-                    "lose": 17
+                    "lose": 19
                 },
                 "Mabel, Heir to Cragflame": {
                     "number": 25,
@@ -1020,8 +1020,8 @@
                     "lose": 2
                 },
                 "Dylan Bellier": {
-                    "number": 20,
-                    "win": 8,
+                    "number": 21,
+                    "win": 9,
                     "draw": 1,
                     "lose": 11
                 },
@@ -1044,10 +1044,10 @@
                     "lose": 7
                 },
                 "Nicolas Gaidier": {
-                    "number": 197,
-                    "win": 77,
+                    "number": 199,
+                    "win": 78,
                     "draw": 3,
-                    "lose": 117
+                    "lose": 118
                 },
                 "Léon Le Loir": {
                     "number": 13,
@@ -1188,10 +1188,10 @@
                     "lose": 1
                 },
                 "David Tanguy": {
-                    "number": 4,
+                    "number": 5,
                     "win": 2,
                     "draw": 0,
-                    "lose": 2
+                    "lose": 3
                 },
                 "Æddis Desaw": {
                     "number": 1,
@@ -1208,7 +1208,7 @@
             }
         },
         "Data Tournoi": {
-            "match number": 122,
+            "match number": 125,
             "decks played": {
                 "Totentanz, Swarm Piper": {
                     "number": 22,
@@ -1283,10 +1283,10 @@
                     "lose": 1
                 },
                 "Wylie Duke, Atiin Hero": {
-                    "number": 6,
-                    "win": 1,
+                    "number": 9,
+                    "win": 2,
                     "draw": 0,
-                    "lose": 5
+                    "lose": 7
                 },
                 "Illuna, Apex of Wishes": {
                     "number": 7,
@@ -1315,8 +1315,8 @@
                     "lose": 2
                 },
                 "Dylan Bellier": {
-                    "number": 18,
-                    "win": 6,
+                    "number": 19,
+                    "win": 7,
                     "draw": 1,
                     "lose": 11
                 },
@@ -1339,10 +1339,10 @@
                     "lose": 6
                 },
                 "Nicolas Gaidier": {
-                    "number": 23,
+                    "number": 24,
                     "win": 9,
                     "draw": 2,
-                    "lose": 12
+                    "lose": 13
                 },
                 "Léon Le Loir": {
                     "number": 8,
@@ -1465,10 +1465,10 @@
                     "lose": 1
                 },
                 "David Tanguy": {
-                    "number": 4,
+                    "number": 5,
                     "win": 2,
                     "draw": 0,
-                    "lose": 2
+                    "lose": 3
                 },
                 "Æddis Desaw": {
                     "number": 1,
@@ -1663,8 +1663,8 @@
     },
     "David Tanguy": {
         "Data": {
-            "ELO": 131.01720432245804,
-            "match number": 20,
+            "ELO": 131.56649489964008,
+            "match number": 22,
             "decks played": {
                 "Aang, at the Crossroads": {
                     "number": 3,
@@ -1677,14 +1677,20 @@
                     "win": 7,
                     "draw": 5,
                     "lose": 5
+                },
+                "Anax and Cymede": {
+                    "number": 2,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "players fought": {
                 "Nicolas Gaidier": {
-                    "number": 4,
+                    "number": 5,
                     "win": 0,
                     "draw": 3,
-                    "lose": 1
+                    "lose": 2
                 },
                 "Louis Liard": {
                     "number": 1,
@@ -1699,8 +1705,8 @@
                     "lose": 1
                 },
                 "Charlotte Beauchamp": {
-                    "number": 4,
-                    "win": 2,
+                    "number": 5,
+                    "win": 3,
                     "draw": 0,
                     "lose": 2
                 },
@@ -1748,12 +1754,13 @@
                 "2026-07-25": 134.08336614753134,
                 "2026-08-01": 141.76115770713497,
                 "2026-08-28": 151.79407275033813,
-                "2026-09-05": 131.01720432245804
+                "2026-09-05": 131.01720432245804,
+                "2026-09-11": 131.56649489964008
             }
         },
         "Data Tournoi": {
-            "ELO": 127.53842012415612,
-            "match number": 20,
+            "ELO": 128.8443015334995,
+            "match number": 22,
             "decks played": {
                 "Aang, at the Crossroads": {
                     "number": 3,
@@ -1766,14 +1773,20 @@
                     "win": 7,
                     "draw": 5,
                     "lose": 5
+                },
+                "Anax and Cymede": {
+                    "number": 2,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "players fought": {
                 "Nicolas Gaidier": {
-                    "number": 4,
+                    "number": 5,
                     "win": 0,
                     "draw": 3,
-                    "lose": 1
+                    "lose": 2
                 },
                 "Louis Liard": {
                     "number": 1,
@@ -1788,8 +1801,8 @@
                     "lose": 1
                 },
                 "Charlotte Beauchamp": {
-                    "number": 4,
-                    "win": 2,
+                    "number": 5,
+                    "win": 3,
                     "draw": 0,
                     "lose": 2
                 },
@@ -1837,14 +1850,15 @@
                 "2026-07-25": 131.20742288779442,
                 "2026-08-01": 139.11600664964533,
                 "2026-08-28": 148.62968275790178,
-                "2026-09-05": 127.53842012415612
+                "2026-09-05": 127.53842012415612,
+                "2026-09-11": 128.8443015334995
             }
         }
     },
     "Dylan Bellier": {
         "Data": {
-            "ELO": 213.9336658884031,
-            "match number": 275,
+            "ELO": 231.2452615080839,
+            "match number": 284,
             "decks played": {
                 "The Wandering Emperor": {
                     "number": 5,
@@ -1943,8 +1957,8 @@
                     "lose": 1
                 },
                 "Oko, Thief of Crowns": {
-                    "number": 4,
-                    "win": 2,
+                    "number": 5,
+                    "win": 3,
                     "draw": 0,
                     "lose": 2
                 },
@@ -2051,10 +2065,10 @@
                     "lose": 2
                 },
                 "Mendicant Core, Guidelight": {
-                    "number": 6,
+                    "number": 8,
                     "win": 3,
                     "draw": 0,
-                    "lose": 3
+                    "lose": 5
                 },
                 "Winter, Misanthropic Guide": {
                     "number": 1,
@@ -2117,8 +2131,8 @@
                     "lose": 3
                 },
                 "Azor, the Lawbringer": {
-                    "number": 2,
-                    "win": 2,
+                    "number": 3,
+                    "win": 3,
                     "draw": 0,
                     "lose": 0
                 },
@@ -2147,8 +2161,8 @@
                     "lose": 1
                 },
                 "Chandra, Spark Hunter": {
-                    "number": 5,
-                    "win": 1,
+                    "number": 6,
+                    "win": 2,
                     "draw": 0,
                     "lose": 4
                 },
@@ -2231,14 +2245,14 @@
                     "lose": 4
                 },
                 "Zurgo Helmsmasher": {
-                    "number": 6,
+                    "number": 7,
                     "win": 3,
                     "draw": 0,
-                    "lose": 3
+                    "lose": 4
                 },
                 "Ral, Izzet Viceroy": {
-                    "number": 3,
-                    "win": 2,
+                    "number": 5,
+                    "win": 4,
                     "draw": 0,
                     "lose": 1
                 },
@@ -2285,10 +2299,10 @@
                     "lose": 0
                 },
                 "Niv-Mizzet, Supreme": {
-                    "number": 3,
+                    "number": 4,
                     "win": 1,
                     "draw": 0,
-                    "lose": 2
+                    "lose": 3
                 },
                 "Kirol, Attentive First-Year": {
                     "number": 3,
@@ -2353,16 +2367,16 @@
                     "lose": 50
                 },
                 "Charlotte Beauchamp": {
-                    "number": 20,
+                    "number": 21,
                     "win": 11,
                     "draw": 1,
-                    "lose": 8
+                    "lose": 9
                 },
                 "Nicolas Gaidier": {
-                    "number": 33,
-                    "win": 14,
+                    "number": 40,
+                    "win": 19,
                     "draw": 0,
-                    "lose": 19
+                    "lose": 21
                 },
                 "Lucie Haslé": {
                     "number": 4,
@@ -2501,6 +2515,12 @@
                     "win": 0,
                     "draw": 0,
                     "lose": 1
+                },
+                "Maël Correia": {
+                    "number": 1,
+                    "win": 0,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "historic": {
@@ -2609,12 +2629,14 @@
                 "2026-08-03": 223.39101318115408,
                 "2026-08-07": 212.4630250130744,
                 "2026-08-16": 202.37807697820682,
-                "2026-09-05": 213.9336658884031
+                "2026-09-05": 213.9336658884031,
+                "2026-09-11": 191.12481500072568,
+                "2026-09-19": 231.2452615080839
             }
         },
         "Data Tournoi": {
-            "ELO": 188.49472343559887,
-            "match number": 108,
+            "ELO": 166.52440895389208,
+            "match number": 110,
             "decks played": {
                 "The Wandering Emperor": {
                     "number": 3,
@@ -2707,10 +2729,10 @@
                     "lose": 2
                 },
                 "Mendicant Core, Guidelight": {
-                    "number": 3,
+                    "number": 5,
                     "win": 2,
                     "draw": 0,
-                    "lose": 1
+                    "lose": 3
                 },
                 "Nahiri, the Harbinger": {
                     "number": 3,
@@ -2805,10 +2827,10 @@
                     "lose": 9
                 },
                 "Charlotte Beauchamp": {
-                    "number": 18,
+                    "number": 19,
                     "win": 11,
                     "draw": 1,
-                    "lose": 6
+                    "lose": 7
                 },
                 "Nicolas Gaidier": {
                     "number": 15,
@@ -2941,6 +2963,12 @@
                     "win": 1,
                     "draw": 0,
                     "lose": 0
+                },
+                "Maël Correia": {
+                    "number": 1,
+                    "win": 0,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "historic": {
@@ -2980,7 +3008,8 @@
                 "2026-04-24": 170.90864818927736,
                 "2026-05-23": 149.00220183588695,
                 "2026-06-06": 177.74668455445027,
-                "2026-09-05": 188.49472343559887
+                "2026-09-05": 188.49472343559887,
+                "2026-09-11": 166.52440895389208
             }
         }
     },
@@ -6417,6 +6446,66 @@
             }
         }
     },
+    "Maël Correia": {
+        "Data": {
+            "ELO": 123.5887578076334,
+            "match number": 2,
+            "decks played": {
+                "Geist of Saint Traft": {
+                    "number": 2,
+                    "win": 2,
+                    "draw": 0,
+                    "lose": 0
+                }
+            },
+            "players fought": {
+                "Nicolas Gaidier": {
+                    "number": 1,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 0
+                },
+                "Dylan Bellier": {
+                    "number": 1,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 0
+                }
+            },
+            "historic": {
+                "2026-09-11": 123.5887578076334
+            }
+        },
+        "Data Tournoi": {
+            "ELO": 122.84416074638023,
+            "match number": 2,
+            "decks played": {
+                "Geist of Saint Traft": {
+                    "number": 2,
+                    "win": 2,
+                    "draw": 0,
+                    "lose": 0
+                }
+            },
+            "players fought": {
+                "Nicolas Gaidier": {
+                    "number": 1,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 0
+                },
+                "Dylan Bellier": {
+                    "number": 1,
+                    "win": 1,
+                    "draw": 0,
+                    "lose": 0
+                }
+            },
+            "historic": {
+                "2026-09-11": 122.84416074638023
+            }
+        }
+    },
     "Milan Arrouas": {
         "Data": {
             "ELO": 313.4354827115359,
@@ -7135,8 +7224,8 @@
     },
     "Nicolas Gaidier": {
         "Data": {
-            "ELO": 415.94230635889164,
-            "match number": 342,
+            "ELO": 365.7477546800399,
+            "match number": 353,
             "decks played": {
                 "Thalia and The Gitrog Monster": {
                     "number": 11,
@@ -7145,10 +7234,10 @@
                     "lose": 3
                 },
                 "Dovin Baan": {
-                    "number": 17,
+                    "number": 18,
                     "win": 7,
                     "draw": 6,
-                    "lose": 4
+                    "lose": 5
                 },
                 "Sigarda, Champion of Light": {
                     "number": 10,
@@ -7157,10 +7246,10 @@
                     "lose": 1
                 },
                 "Dina, Soul Steeper": {
-                    "number": 7,
+                    "number": 8,
                     "win": 1,
                     "draw": 0,
-                    "lose": 6
+                    "lose": 7
                 },
                 "Sarkhan Unbroken": {
                     "number": 12,
@@ -7169,10 +7258,10 @@
                     "lose": 5
                 },
                 "Admiral Beckett Brass": {
-                    "number": 11,
+                    "number": 12,
                     "win": 3,
                     "draw": 0,
-                    "lose": 8
+                    "lose": 9
                 },
                 "Camellia, the Seedmiser": {
                     "number": 9,
@@ -7187,10 +7276,10 @@
                     "lose": 2
                 },
                 "Etrata, the Silencer": {
-                    "number": 7,
+                    "number": 8,
                     "win": 3,
                     "draw": 1,
-                    "lose": 3
+                    "lose": 4
                 },
                 "Yenna, Redtooth Regent": {
                     "number": 1,
@@ -7265,8 +7354,8 @@
                     "lose": 0
                 },
                 "Huatli, Poet of Unity": {
-                    "number": 5,
-                    "win": 4,
+                    "number": 6,
+                    "win": 5,
                     "draw": 0,
                     "lose": 1
                 },
@@ -7361,10 +7450,10 @@
                     "lose": 1
                 },
                 "Tovolar, Dire Overlord": {
-                    "number": 1,
-                    "win": 0,
+                    "number": 4,
+                    "win": 2,
                     "draw": 0,
-                    "lose": 1
+                    "lose": 2
                 },
                 "Raffine, Scheming Seer": {
                     "number": 2,
@@ -7391,10 +7480,10 @@
                     "lose": 2
                 },
                 "Haliya, Ascendant Cadet": {
-                    "number": 3,
+                    "number": 4,
                     "win": 1,
                     "draw": 0,
-                    "lose": 2
+                    "lose": 3
                 },
                 "Nicol Bolas, God-Pharaoh": {
                     "number": 6,
@@ -7415,8 +7504,8 @@
                     "lose": 0
                 },
                 "Grub, Storied Matriarch": {
-                    "number": 9,
-                    "win": 5,
+                    "number": 10,
+                    "win": 6,
                     "draw": 0,
                     "lose": 4
                 },
@@ -7439,10 +7528,10 @@
                     "lose": 0
                 },
                 "Sanar, Unfinished Genius": {
-                    "number": 9,
+                    "number": 10,
                     "win": 9,
                     "draw": 0,
-                    "lose": 0
+                    "lose": 1
                 },
                 "Abigale, Poet Laureate": {
                     "number": 1,
@@ -7465,10 +7554,10 @@
                     "lose": 0
                 },
                 "Dylan Bellier": {
-                    "number": 33,
-                    "win": 19,
+                    "number": 40,
+                    "win": 21,
                     "draw": 0,
-                    "lose": 14
+                    "lose": 19
                 },
                 "Lucie Haslé": {
                     "number": 5,
@@ -7495,10 +7584,10 @@
                     "lose": 1
                 },
                 "Charlotte Beauchamp": {
-                    "number": 197,
-                    "win": 117,
+                    "number": 199,
+                    "win": 118,
                     "draw": 3,
-                    "lose": 77
+                    "lose": 78
                 },
                 "Gaëlle Richet": {
                     "number": 22,
@@ -7627,8 +7716,8 @@
                     "lose": 2
                 },
                 "David Tanguy": {
-                    "number": 4,
-                    "win": 1,
+                    "number": 5,
+                    "win": 2,
                     "draw": 3,
                     "lose": 0
                 },
@@ -7655,6 +7744,12 @@
                     "win": 1,
                     "draw": 0,
                     "lose": 0
+                },
+                "Maël Correia": {
+                    "number": 1,
+                    "win": 0,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "historic": {
@@ -7767,12 +7862,15 @@
                 "2026-07-25": 381.58482954592085,
                 "2026-08-01": 392.36813056865014,
                 "2026-08-28": 413.3057732535593,
-                "2026-09-05": 415.94230635889164
+                "2026-09-05": 415.94230635889164,
+                "2026-09-06": 403.2854653545494,
+                "2026-09-11": 405.86820118739814,
+                "2026-09-19": 365.7477546800399
             }
         },
         "Data Tournoi": {
-            "ELO": 382.8444071338475,
-            "match number": 134,
+            "ELO": 386.0055844756421,
+            "match number": 137,
             "decks played": {
                 "Thalia and The Gitrog Monster": {
                     "number": 6,
@@ -7959,6 +8057,12 @@
                     "win": 2,
                     "draw": 0,
                     "lose": 1
+                },
+                "Tovolar, Dire Overlord": {
+                    "number": 3,
+                    "win": 2,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "players fought": {
@@ -8005,8 +8109,8 @@
                     "lose": 1
                 },
                 "Charlotte Beauchamp": {
-                    "number": 23,
-                    "win": 12,
+                    "number": 24,
+                    "win": 13,
                     "draw": 2,
                     "lose": 9
                 },
@@ -8131,8 +8235,8 @@
                     "lose": 1
                 },
                 "David Tanguy": {
-                    "number": 4,
-                    "win": 1,
+                    "number": 5,
+                    "win": 2,
                     "draw": 3,
                     "lose": 0
                 },
@@ -8159,6 +8263,12 @@
                     "win": 1,
                     "draw": 0,
                     "lose": 0
+                },
+                "Maël Correia": {
+                    "number": 1,
+                    "win": 0,
+                    "draw": 0,
+                    "lose": 1
                 }
             },
             "historic": {
@@ -8208,7 +8318,8 @@
                 "2026-07-25": 343.8650486504778,
                 "2026-08-01": 355.62639576634,
                 "2026-08-28": 378.82360039010274,
-                "2026-09-05": 382.8444071338475
+                "2026-09-05": 382.8444071338475,
+                "2026-09-11": 386.0055844756421
             }
         }
     },
