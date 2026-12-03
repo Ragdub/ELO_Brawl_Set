@@ -74,9 +74,9 @@ def get_date(magic_set, scryfall_json):
         return date
     else:
         sets_data = requests.get("https://api.scryfall.com/sets")
-        sets_data.raise_for_status()
+        sets_json = sets_data.json()
         with open(SCRYFALL_SETS, "w", encoding="utf-8") as datas:
-            json.dump(sets_data.json(), datas, ensure_ascii=False)
+            json.dump(sets_json, datas, ensure_ascii=False)
         scryfall_json = sets_data
         date = search_date(magic_set, scryfall_json)
         if date is not None:
